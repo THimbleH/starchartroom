@@ -1,0 +1,25 @@
+app:
+  id: "7708477597558161443"
+  name: "星图室 Star Chart Room"
+  slogan: "把整个天球搬进房间——你站在宇宙的中心"
+  description: "VR 沉浸式观星应用。36 星座 / 364 颗恒星按 HYG 真实星表 1:1 还原，可旋转缩放的三维天球、射线点选识星、拨动四季拨杆看星空流转，含 36 道寻星挑战、中国 98 星官与 10 个深空天体。左手柄 X 键呼出菜单，内置三页观星指南。"
+  tags: [ "教育学习" ]
+  category: "application"
+  icon: "D:/unityproject/pico/StarMap/build/vibelab_assets/icon_1024.png"
+  landscape: "D:/unityproject/pico/StarMap/build/vibelab_assets/poster_2560x1440.png"
+  detail_images:
+    - "D:/unityproject/pico/StarMap/build/vibelab_assets/detail_01_winter.png"
+    - "D:/unityproject/pico/StarMap/build/vibelab_assets/detail_02_asterism.png"
+    - "D:/unityproject/pico/StarMap/build/vibelab_assets/detail_03_seasons.png"
+  videos: []
+version:
+  name: "V1.0.0"
+  notes: "首发版本：三维星图、点选识星、四季流转、寻星挑战、中国星官、深空天体、手柄菜单与观星指南。"
+build:
+  repo_url: "https://github.com/THimbleH/starchartroom"
+  repo_visibility: "public"
+  tech_stack: "Unity 6"
+  ai_tool: "WorkBuddy"
+  ai_model: "Claude"
+  features: [ "controller_support" ]
+  teammates: []

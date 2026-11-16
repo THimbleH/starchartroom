@@ -9,3 +9,4 @@ build/
 unityLibrary/src/main/Il2CppOutputProject/
 
 .cxx/
+.vibelab/
