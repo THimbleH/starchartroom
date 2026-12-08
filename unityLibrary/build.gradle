@@ -108,7 +108,7 @@ tasks.register('buildIl2Cpp') {
 android {
    sourceSets {
        main {
-           jni.srcDirs = []
+           jni.srcDirs = ["src/main/Il2CppOutputProject"]
        }
    }
 }
@@ -210,7 +210,4 @@ def execCommand(String workDir, List<String> command, Map<String, String> env = 
         error.append("Command Line:\n${command.join(' ')}\n");
         throw new GradleException(error.toString())
     }
-}
-tasks.named("buildIl2Cpp").configure {
-    enabled = false
-}
+}
